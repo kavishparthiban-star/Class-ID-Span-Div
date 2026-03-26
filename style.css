@@ -1,0 +1,32 @@
+.luxurious-roman-regular {
+  font-family: "Luxurious Roman", serif;
+  font-weight: 400;
+  font-style: normal;
+} html {
+  height: 100%;
+  width: 100%;
+} body {
+  background-color: lightblue;
+
+} .little {
+  width: 100px;
+
+} .big {
+  width: 500px;
+
+} .part1 {
+  color:blue
+  
+} .part2 {
+  color: red;
+
+} .part3 {
+  color: green;
+
+} .important {
+  border-style: solid;
+
+} .thingy {
+  background-color: yellow;
+
+}
